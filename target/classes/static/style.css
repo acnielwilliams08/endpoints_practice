@@ -1,0 +1,51 @@
+body {
+  background-color: rgb(41, 41, 41);
+  color: rgb(14, 90, 37);
+  width: 98%;
+  min-height: 90vh;
+  padding: 1rem;
+  box-sizing: border-box;
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.create {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#users_container {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.user_card {
+  background-color: rgb(78, 78, 78);
+  color: aliceblue;
+  padding: 0.5rem;
+  border-radius: 15px;
+  min-width: 8rem;
+}
+
+.user_name {
+  width: 100%;
+  text-align: center;
+  margin: 0;
+}
+
+.description_container {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.delete_button {
+  width: 100%;
+  border-radius: 10px;
+  font-size: large;
+}
